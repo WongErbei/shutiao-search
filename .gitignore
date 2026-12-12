@@ -1,0 +1,6 @@
+*.log
+UserData/
+out/
+build/
+.venv/
+node_modules/
