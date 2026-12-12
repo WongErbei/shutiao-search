@@ -2,5 +2,5 @@
 UserData/
 out/
 build/
-.venv/
-node_modules/
+*.exe
+*.apk

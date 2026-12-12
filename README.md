@@ -14,6 +14,8 @@
 
 ## 下载
 
+前往 **[Releases](https://github.com/WongErbei/shutiao-search/releases/latest)** 下载最新版本：
+
 | 平台 | 文件 | 说明 |
 |---|---|---|
 | Windows | `Shutiao-Search-2.1.4-win-x64.exe` | Win10 / 11，64 位与 32 位通用 |
