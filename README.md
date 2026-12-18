@@ -25,6 +25,17 @@
 
 **Windows 版需要联网安装**：安装程序会检测 Microsoft Edge WebView2，缺了会自动从微软官方下载安装。
 
+## 历史版本与回退
+
+GitHub Releases 会**永久保留每一个已发布的版本**，即使最新版出现严重问题，也可以随时回退：
+
+- [v2.1.6](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.6) —— 当前最新（硬件加速关闭确认 + 状态提示）
+- [v2.1.5](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.5)
+- [v2.1.4](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.4)
+
+回退方法：在对应版本的 Release 页面下载 `Shutiao-Search-<版本>-win-x64.exe` 或 `-android.apk`，覆盖安装即可。
+注意：旧版内置的自动更新仍会检测到官网的最新版本号并提示升级，回退后可以先忽略更新提示。
+
 ## 功能
 
 - **搜索聚合** —— 必应 / 谷歌一键切换
