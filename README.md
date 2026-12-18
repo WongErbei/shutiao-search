@@ -18,8 +18,8 @@
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
-| Windows | `Shutiao-Search-2.1.4-win-x64.exe` | Win10 / 11，64 位与 32 位通用 |
-| Android | `Shutiao-Search-2.1.4-android.apk` | Android 7.0 (API 24) 及以上 |
+| Windows | `Shutiao-Search-2.1.5-win-x64.exe` | Win10 / 11，64 位与 32 位通用 |
+| Android | `Shutiao-Search-2.1.5-android.apk` | Android 7.0 (API 24) 及以上 |
 
 也可以直接从官网下载页获取最新版本：<https://franknan.dpdns.org/download>
 
@@ -49,9 +49,9 @@
 
 ## 版本
 
-当前版本 **2.1.4**：
+当前版本 **2.1.5**：
 
-- 取消启动动画，点开直接进主界面，启动速度提升约 4 秒
+- 因更换企业邮箱，更新了条款里的联系方式（企业邮箱 shutiaosearch_official@shutiaosearch.top）
 - 修复启动瞬间的白屏闪烁
 - 修复改用 Windows Installer 安装后开始菜单缺少「卸载」入口的问题
 - 修复自动更新装不上的问题
@@ -69,7 +69,7 @@
 
 - 官网右下角「提交反馈」
 - 客服 QQ：3822909262
-- 邮箱：erbei2012@gmail.com
+- 邮箱：shutiaosearch_official@shutiaosearch.top
 
 ## 版权
 
