@@ -18,8 +18,8 @@
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
-| Windows | `Shutiao-Search-2.1.5-win-x64.exe` | Win10 / 11，64 位与 32 位通用 |
-| Android | `Shutiao-Search-2.1.5-android.apk` | Android 7.0 (API 24) 及以上 |
+| Windows | `Shutiao-Search-2.1.6-win-x64.exe` | Win10 / 11，64 位与 32 位通用 |
+| Android | `Shutiao-Search-2.1.6-android.apk` | Android 7.0 (API 24) 及以上 |
 
 也可以直接从官网下载页获取最新版本：<https://franknan.dpdns.org/download>
 
@@ -49,7 +49,7 @@
 
 ## 版本
 
-当前版本 **2.1.5**：
+当前版本 **2.1.6**：
 
 - 因更换企业邮箱，更新了条款里的联系方式（企业邮箱 shutiaosearch_official@shutiaosearch.top）
 - 修复启动瞬间的白屏闪烁
