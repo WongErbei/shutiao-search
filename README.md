@@ -29,12 +29,30 @@
 
 GitHub Releases 会**永久保留每一个已发布的版本**，即使最新版出现严重问题，也可以随时回退：
 
-- [v2.1.6](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.6) —— 当前最新（硬件加速关闭确认 + 状态提示）
-- [v2.1.5](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.5)
-- [v2.1.4](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.4)
+| 版本 | 实际发布时间（北京时间） | 说明 |
+|---|---|---|
+| [v2.1.6](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.6) | 2026-12-18 20:49 | 当前最新：硬件加速关闭确认 + 状态提示 |
+| [v2.1.5](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.5) | 2026-12-18 20:23 | 更换企业邮箱、同步网站条款页 |
+| [v2.1.4](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.4) | 2026-12-12 19:10 | 取消启动动画、修复白屏闪烁、日志轮转 |
+| [v2.1.3](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.3) | 2026-11-29 11:10 | 修复自动更新安装 |
+| [v2.1.2](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.2) | 2026-11-28 22:07 | 修复自动更新安装 |
+| [v2.1.1](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.1) | 2026-11-28 21:57 | 首次启动协议改为逐份确认 |
+| [v2.1.0](https://github.com/WongErbei/shutiao-search/releases/tag/v2.1.0) | 2026-11-28 21:28 | 补上开始菜单「卸载」入口 |
+| [v2.0.9](https://github.com/WongErbei/shutiao-search/releases/tag/v2.0.9) | 2026-11-28 19:11 | 新增站内公告 |
+| [v2.0.8](https://github.com/WongErbei/shutiao-search/releases/tag/v2.0.8) | 2026-11-28 18:22 | 自定义壁纸、酷狗账号登录 |
+| [v2.0.7](https://github.com/WongErbei/shutiao-search/releases/tag/v2.0.7) | 2026-11-21 18:00 | Windows Installer 安装、SHA-256 校验 |
+| [v2.0.6](https://github.com/WongErbei/shutiao-search/releases/tag/v2.0.6) | 2026-11-21 17:39 | 启动页固定为主站首页 |
+| [v2.0.5](https://github.com/WongErbei/shutiao-search/releases/tag/v2.0.5) | 2026-11-15 15:52 | 设置面板补全浏览器选项 |
+| [v2.0.4](https://github.com/WongErbei/shutiao-search/releases/tag/v2.0.4) | 2026-11-15 12:45 | 用户协议、免责声明、开源许可 |
+| [v2.0.3](https://github.com/WongErbei/shutiao-search/releases/tag/v2.0.3) | 2026-11-15 12:01 | 新增隐私条款 |
+| [v2.0.2](https://github.com/WongErbei/shutiao-search/releases/tag/v2.0.2) | 2026-11-14 15:24 | 加强网站与下载环节安全性 |
 
 回退方法：在对应版本的 Release 页面下载 `Shutiao-Search-<版本>-win-x64.exe` 或 `-android.apk`，覆盖安装即可。
 注意：旧版内置的自动更新仍会检测到官网的最新版本号并提示升级，回退后可以先忽略更新提示。
+
+> 时间均为北京时间。v2.1.4 及之后取自 GitHub Release 的实际发布记录；更早版本取自本地安装包的最后构建时间。
+> v2.0.2–v2.1.3 的安装包是 2026-12-18 补传归档的原版文件，未重新构建。
+> 每个版本的 SHA-256 都写在对应的 Release 说明里，全量清单见 [SHA256SUMS-history.txt](https://github.com/WongErbei/shutiao-search/blob/main/SHA256SUMS-history.txt)。
 
 ## 功能
 
